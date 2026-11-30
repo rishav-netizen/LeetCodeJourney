@@ -77,6 +77,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [1470-shuffle-the-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1480-running-sum-of-1d-array) |
 | [1528-shuffle-string](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1528-shuffle-string) |
+| [1534-count-good-triplets](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1534-count-good-triplets) |
 | [1672-richest-customer-wealth](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1672-richest-customer-wealth) |
 | [1701-average-waiting-time](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1701-average-waiting-time) |
 | [1732-find-the-highest-altitude](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1732-find-the-highest-altitude) |
@@ -540,6 +541,7 @@ This repository contains my solutions to LeetCode problems as I work through
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0204-count-primes) |
+| [1534-count-good-triplets](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1534-count-good-triplets) |
 | [3483-unique-3-digit-even-numbers](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3483-unique-3-digit-even-numbers) |
 ## Monotonic Stack
 |  |
