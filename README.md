@@ -124,6 +124,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3668-restore-finishing-order) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3899-angles-of-a-triangle](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3899-angles-of-a-triangle) |
@@ -215,6 +216,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3668-restore-finishing-order](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3668-restore-finishing-order) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Math
 |  |
