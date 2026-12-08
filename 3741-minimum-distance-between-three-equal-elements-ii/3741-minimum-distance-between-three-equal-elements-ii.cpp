@@ -2,7 +2,7 @@ class Solution {
 public:
     int minimumDistance(vector<int>& nums) {
         int n = nums.size();
-        map<int, vector<int>> indices;
+        unordered_map<int, vector<int>> indices;
         for(int i = 0; i < n; ++i)
         {
             indices[nums[i]].push_back(i);
