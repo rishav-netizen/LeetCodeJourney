@@ -628,4 +628,8 @@ This repository contains my solutions to LeetCode problems as I work through
 |  |
 | ------- |
 | [1409-queries-on-a-permutation-with-key](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1409-queries-on-a-permutation-with-key) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
