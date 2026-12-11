@@ -7,14 +7,11 @@ public:
         {
             even_s1.push_back(s1[i]);
             even_s2.push_back(s2[i]);
+            odd_s1.push_back(s1[i + 1]);
+            odd_s2.push_back(s2[i + 1]);
         }
         sort(even_s1.begin(), even_s1.end());
         sort(even_s2.begin(), even_s2.end());
-        for(int i = 1; i < n; i+=2)
-        {
-            odd_s1.push_back(s1[i]);
-            odd_s2.push_back(s2[i]);
-        }
         sort(odd_s1.begin(), odd_s1.end());
         sort(odd_s2.begin(), odd_s2.end());
 
