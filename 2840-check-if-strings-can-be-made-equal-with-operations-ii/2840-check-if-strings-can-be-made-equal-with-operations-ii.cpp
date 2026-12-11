@@ -2,19 +2,29 @@ class Solution {
 public:
     bool checkStrings(string s1, string s2) {
         int n = s1.size();
-        string odd_s1 = "", odd_s2 = "", even_s1 = "", even_s2 = "";
+
+        vector<int> e_hash(26, 0);
+        vector<int> o_hash(26, 0);
+
         for(int i = 0; i < n; i+=2)
         {
-            even_s1.push_back(s1[i]);
-            even_s2.push_back(s2[i]);
-            odd_s1.push_back(s1[i + 1]);
-            odd_s2.push_back(s2[i + 1]);
+            e_hash[s1[i] - 'a']++;
+            e_hash[s2[i] - 'a']--;
         }
-        sort(even_s1.begin(), even_s1.end());
-        sort(even_s2.begin(), even_s2.end());
-        sort(odd_s1.begin(), odd_s1.end());
-        sort(odd_s2.begin(), odd_s2.end());
 
-        return odd_s1 == odd_s2 and even_s1 == even_s2;
+        for(int i = 1; i < n; i+=2)
+        {
+            o_hash[s1[i] - 'a']++;
+            o_hash[s2[i] - 'a']--;
+        }
+
+        for(int i = 0; i < 26; i++)
+        {
+            if(e_hash[i] != 0 || o_hash[i] != 0) 
+            {
+                return false;
+            }
+        }
+        return true;
     }
 };
