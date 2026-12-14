@@ -74,6 +74,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0560-subarray-sum-equals-k](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0704-binary-search) |
 | [0832-flipping-an-image](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0832-flipping-an-image) |
+| [0875-koko-eating-bananas](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0977-squares-of-a-sorted-array) |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [1313-decompress-run-length-encoded-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1313-decompress-run-length-encoded-list) |
@@ -309,6 +310,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0532-k-diff-pairs-in-an-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0875-koko-eating-bananas) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Newton's Method
