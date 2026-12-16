@@ -86,6 +86,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1480-running-sum-of-1d-array) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1528-shuffle-string](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1528-shuffle-string) |
 | [1534-count-good-triplets](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1534-count-good-triplets) |
 | [1539-kth-missing-positive-number](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1539-kth-missing-positive-number) |
@@ -319,6 +320,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1539-kth-missing-positive-number) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Newton's Method
