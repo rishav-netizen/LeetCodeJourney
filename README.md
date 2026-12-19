@@ -67,6 +67,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0179-largest-number](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0204-count-primes) |
+| [0216-combination-sum-iii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0216-combination-sum-iii) |
 | [0229-majority-element-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0268-missing-number) |
@@ -658,6 +659,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0040-combination-sum-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0090-subsets-ii) |
+| [0216-combination-sum-iii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0216-combination-sum-iii) |
 | [1980-find-unique-binary-string](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1980-find-unique-binary-string) |
 ## Brainteaser
 |  |
