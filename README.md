@@ -697,4 +697,8 @@ This repository contains my solutions to LeetCode problems as I work through
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1791-find-center-of-star-graph) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
