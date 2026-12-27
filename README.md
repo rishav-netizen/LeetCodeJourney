@@ -146,6 +146,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [3668-restore-finishing-order](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3668-restore-finishing-order) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
+| [3842-toggle-light-bulbs](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3899-angles-of-a-triangle](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3899-angles-of-a-triangle) |
@@ -210,6 +211,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [2974-minimum-number-game](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/2974-minimum-number-game) |
 | [3024-type-of-triangle](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3024-type-of-triangle) |
 | [3467-transform-array-by-parity](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3467-transform-array-by-parity) |
+| [3842-toggle-light-bulbs](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -250,6 +252,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [3718-smallest-missing-multiple-of-k](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3842-toggle-light-bulbs](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -372,6 +375,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
