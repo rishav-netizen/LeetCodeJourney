@@ -598,6 +598,7 @@ This repository contains my solutions to LeetCode problems as I work through
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0326-power-of-three) |
@@ -705,5 +706,6 @@ This repository contains my solutions to LeetCode problems as I work through
 ## Linked List
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
