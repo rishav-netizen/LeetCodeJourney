@@ -709,6 +709,7 @@ This repository contains my solutions to LeetCode problems as I work through
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0002-add-two-numbers) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0206-reverse-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
