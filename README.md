@@ -174,6 +174,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0344-reverse-string](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0344-reverse-string) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0832-flipping-an-image](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0832-flipping-an-image) |
+| [0876-middle-of-the-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1768-merge-strings-alternately](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1768-merge-strings-alternately) |
@@ -716,4 +717,5 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0141-linked-list-cycle](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0237-delete-node-in-a-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
