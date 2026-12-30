@@ -166,6 +166,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0088-merge-sorted-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -194,6 +195,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0049-group-anagrams](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0179-largest-number) |
 | [0229-majority-element-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0229-majority-element-ii) |
@@ -480,6 +482,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0240-search-a-2d-matrix-ii) |
@@ -719,7 +722,12 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0876-middle-of-the-linked-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
