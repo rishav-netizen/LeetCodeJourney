@@ -162,6 +162,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0075-sort-colors) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0141-linked-list-cycle) |
@@ -715,6 +716,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | ------- |
 | [0002-add-two-numbers](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0021-merge-two-sorted-lists) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0206-reverse-linked-list) |
