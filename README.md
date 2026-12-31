@@ -75,6 +75,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0283-move-zeroes](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0283-move-zeroes) |
 | [0312-burst-balloons](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0312-burst-balloons) |
 | [0347-top-k-frequent-elements](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0347-top-k-frequent-elements) |
+| [0455-assign-cookies](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0485-max-consecutive-ones) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0540-single-element-in-a-sorted-array) |
@@ -176,6 +177,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0202-happy-number](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0344-reverse-string) |
+| [0455-assign-cookies](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0455-assign-cookies) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0832-flipping-an-image](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0832-flipping-an-image) |
 | [0876-middle-of-the-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0876-middle-of-the-linked-list) |
@@ -205,6 +207,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0268-missing-number](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0389-find-the-difference) |
+| [0455-assign-cookies](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0455-assign-cookies) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -511,6 +514,7 @@ This repository contains my solutions to LeetCode problems as I work through
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -574,6 +578,7 @@ This repository contains my solutions to LeetCode problems as I work through
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0179-largest-number) |
+| [0455-assign-cookies](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0455-assign-cookies) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1877-minimize-maximum-pair-sum-in-array) |
