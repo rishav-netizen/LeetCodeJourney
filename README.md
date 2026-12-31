@@ -135,6 +135,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -252,6 +253,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3162-find-the-number-of-good-pairs-i) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3483-unique-3-digit-even-numbers](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3483-unique-3-digit-even-numbers) |
 | [3484-design-spreadsheet](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3484-design-spreadsheet) |
@@ -731,6 +733,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0237-delete-node-in-a-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0876-middle-of-the-linked-list) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Merge Sort
 |  |
 | ------- |
