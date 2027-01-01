@@ -295,6 +295,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0367-valid-perfect-square](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0367-valid-perfect-square) |
 | [0382-linked-list-random-node](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0382-linked-list-random-node) |
 | [0412-fizz-buzz](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0412-fizz-buzz) |
+| [0445-add-two-numbers-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0509-fibonacci-number) |
 | [1154-day-of-the-year](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1154-day-of-the-year) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -555,6 +556,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | ------- |
 | [0042-trapping-rain-water](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0042-trapping-rain-water) |
 | [0224-basic-calculator](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0224-basic-calculator) |
+| [0445-add-two-numbers-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0445-add-two-numbers-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/2390-removing-stars-from-a-string) |
@@ -743,6 +745,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0237-delete-node-in-a-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0328-odd-even-linked-list) |
 | [0382-linked-list-random-node](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0382-linked-list-random-node) |
+| [0445-add-two-numbers-ii](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0445-add-two-numbers-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0876-middle-of-the-linked-list) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Merge Sort
