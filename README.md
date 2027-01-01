@@ -293,6 +293,7 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0268-missing-number](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0367-valid-perfect-square) |
+| [0382-linked-list-random-node](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0382-linked-list-random-node) |
 | [0412-fizz-buzz](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0509-fibonacci-number) |
 | [1154-day-of-the-year](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/1154-day-of-the-year) |
@@ -741,10 +742,19 @@ This repository contains my solutions to LeetCode problems as I work through
 | [0206-reverse-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0328-odd-even-linked-list) |
+| [0382-linked-list-random-node](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0382-linked-list-random-node) |
 | [0876-middle-of-the-linked-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0876-middle-of-the-linked-list) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Merge Sort
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0148-sort-list) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0382-linked-list-random-node](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0382-linked-list-random-node) |
+## Randomized
+|  |
+| ------- |
+| [0382-linked-list-random-node](https://github.com/rishav-netizen/LeetCodeJourney/tree/master/0382-linked-list-random-node) |
 <!---LeetCode Topics End-->
